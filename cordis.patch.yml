@@ -1,0 +1,8 @@
+# @dsh-external/dsh-openviking-studio bundle layer: add the OpenViking
+# Studio panel entry to the web profile roster.
+- insert:
+    - id: openviking-studio
+      name: '@dsh-external/dsh-openviking-studio'
+      config:
+        endpoint: 'http://127.0.0.1:1933'
+        label: 'OpenViking Studio'
